@@ -477,9 +477,9 @@ $activePage = $view ? 'enquiries' : $page;
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Admin | <?= e(SITE_NAME) ?></title>
-  <link rel="icon" type="image/svg+xml" href="<?= e(SITE_URL) ?>/includes/assets/img/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="../includes/assets/img/favicon.svg">
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="<?= e(SITE_URL) ?>/includes/assets/css/upgrade.css?v=<?= (int) @filemtime(__DIR__ . '/../includes/assets/css/upgrade.css') ?>">
+  <link rel="stylesheet" href="../includes/assets/css/upgrade.css?v=<?= (int) @filemtime(__DIR__ . '/../includes/assets/css/upgrade.css') ?>">
 </head>
 <body class="admin-body">
 <?php if (!$loggedIn): ?>

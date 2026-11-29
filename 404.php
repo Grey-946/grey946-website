@@ -11,8 +11,8 @@ require_once __DIR__ . '/includes/header.php';
     <h2 style="margin-top:-10px">This page could not be found.</h2>
     <p>The page you are looking for may have been moved or no longer exists.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px">
-      <a class="btn btn-primary-custom" href="<?= e(SITE_URL) ?>/index.php">Back to home</a>
-      <a class="btn btn-outline-custom" href="<?= e(SITE_URL) ?>/contact.php">Contact us</a>
+      <a class="btn btn-primary-custom" href="index.php">Back to home</a>
+      <a class="btn btn-outline-custom" href="contact.php">Contact us</a>
     </div>
   </div>
 </section>

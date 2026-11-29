@@ -9,19 +9,19 @@
     <div class="footer-col">
       <h4>Company</h4>
       <ul>
-        <li><a href="<?= e(SITE_URL) ?>/about.php">About us</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/portfolio.php">Portfolio</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/pricing.php">Pricing</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/contact.php">Contact</a></li>
+        <li><a href="about.php">About us</a></li>
+        <li><a href="portfolio.php">Portfolio</a></li>
+        <li><a href="pricing.php">Pricing</a></li>
+        <li><a href="contact.php">Contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Services</h4>
       <ul>
-        <li><a href="<?= e(SITE_URL) ?>/services.php#web">Web development</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/services.php#software">Software development</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/services.php#design">UI/UX &amp; design</a></li>
-        <li><a href="<?= e(SITE_URL) ?>/services.php#consultancy">Consultancy</a></li>
+        <li><a href="services.php#web">Web development</a></li>
+        <li><a href="services.php#software">Software development</a></li>
+        <li><a href="services.php#design">UI/UX &amp; design</a></li>
+        <li><a href="services.php#consultancy">Consultancy</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -36,7 +36,7 @@
   </div>
   <div class="container footer-bottom">
     <p>&copy; <?= date('Y') ?> <?= e(SITE_NAME) ?>. All rights reserved.</p>
-    <p><a href="<?= e(SITE_URL) ?>/privacy.php">Privacy policy</a> &middot; <a href="<?= e(SITE_URL) ?>/admin/">Admin</a></p>
+    <p><a href="privacy.php">Privacy policy</a> &middot; <a href="admin/">Admin</a></p>
   </div>
 </footer>
 <a class="whatsapp-float" href="https://wa.me/<?= e(SITE_WHATSAPP_INTL) ?>?text=<?= e(rawurlencode('Hello GREY946, I would like to discuss a project.')) ?>" target="_blank" rel="noopener" aria-label="Chat with GREY946 on WhatsApp">

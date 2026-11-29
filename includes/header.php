@@ -9,7 +9,12 @@ if (!defined('SITE_NAME')) {
 $pageTitle       = $pageTitle       ?? SITE_NAME;
 $pageDescription = $pageDescription ?? SITE_TAGLINE;
 $currentScript   = basename($_SERVER['SCRIPT_NAME'] ?? '');
-$siteBaseUrl     = rtrim(SITE_URL, '/');
+$scheme         = 'http';
+if (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') { $scheme = 'https'; }
+if (!empty($_SERVER['HTTP_X_FORWARDED_PROTO'])) { $scheme = $_SERVER['HTTP_X_FORWARDED_PROTO']; }
+$host           = $_SERVER['HTTP_HOST'] ?? 'localhost';
+$reqDir         = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php')), '/');
+$siteBaseUrl    = $scheme . '://' . $host . $reqDir;
 $canonicalUrl    = $siteBaseUrl . '/' . rawurlencode($currentScript ?: 'index.php');
 $assetVersion    = max((int) @filemtime(__DIR__ . '/assets/css/upgrade.css'), (int) @filemtime(__DIR__ . '/assets/js/main.js'));
 ?>
@@ -60,18 +65,18 @@ $assetVersion    = max((int) @filemtime(__DIR__ . '/assets/css/upgrade.css'), (i
         ],
     ], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_SLASHES);
   ?></script>
-  <link rel="icon" type="image/svg+xml" href="<?= e(SITE_URL) ?>/includes/assets/img/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="includes/assets/img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="<?= e(SITE_URL) ?>/includes/assets/css/upgrade.css?v=<?= $assetVersion ?>">
-  <script src="<?= e(SITE_URL) ?>/includes/assets/js/main.js?v=<?= $assetVersion ?>" defer></script>
+  <link rel="stylesheet" href="includes/assets/css/upgrade.css?v=<?= $assetVersion ?>">
+  <script src="includes/assets/js/main.js?v=<?= $assetVersion ?>" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a class="brand" href="<?= e(SITE_URL) ?>/index.php" aria-label="<?= e(SITE_NAME) ?> home">
+    <a class="brand" href="index.php" aria-label="<?= e(SITE_NAME) ?> home">
       <span class="brand-mark">G<span>9</span></span>
       <span class="brand-text">GREY<span>946</span></span>
     </a>
@@ -79,13 +84,13 @@ $assetVersion    = max((int) @filemtime(__DIR__ . '/assets/css/upgrade.css'), (i
       <span></span><span></span><span></span>
     </button>
     <nav class="primary-nav" id="primary-nav" aria-label="Primary">
-      <a href="<?= e(SITE_URL) ?>/index.php"<?= $currentScript === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Home</a>
-      <a href="<?= e(SITE_URL) ?>/about.php"<?= $currentScript === 'about.php' ? ' class="active" aria-current="page"' : '' ?>>About</a>
-      <a href="<?= e(SITE_URL) ?>/services.php"<?= $currentScript === 'services.php' ? ' class="active" aria-current="page"' : '' ?>>Services</a>
-      <a href="<?= e(SITE_URL) ?>/portfolio.php"<?= $currentScript === 'portfolio.php' ? ' class="active" aria-current="page"' : '' ?>>Portfolio</a>
-      <a href="<?= e(SITE_URL) ?>/pricing.php"<?= $currentScript === 'pricing.php' ? ' class="active" aria-current="page"' : '' ?>>Pricing</a>
-      <a href="<?= e(SITE_URL) ?>/contact.php"<?= $currentScript === 'contact.php' ? ' class="active" aria-current="page"' : '' ?>>Contact</a>
-      <a class="btn btn-primary-custom nav-cta" href="<?= e(SITE_URL) ?>/contact.php">Start a project</a>
+      <a href="index.php"<?= $currentScript === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Home</a>
+      <a href="about.php"<?= $currentScript === 'about.php' ? ' class="active" aria-current="page"' : '' ?>>About</a>
+      <a href="services.php"<?= $currentScript === 'services.php' ? ' class="active" aria-current="page"' : '' ?>>Services</a>
+      <a href="portfolio.php"<?= $currentScript === 'portfolio.php' ? ' class="active" aria-current="page"' : '' ?>>Portfolio</a>
+      <a href="pricing.php"<?= $currentScript === 'pricing.php' ? ' class="active" aria-current="page"' : '' ?>>Pricing</a>
+      <a href="contact.php"<?= $currentScript === 'contact.php' ? ' class="active" aria-current="page"' : '' ?>>Contact</a>
+      <a class="btn btn-primary-custom nav-cta" href="contact.php">Start a project</a>
     </nav>
   </div>
 </header>
