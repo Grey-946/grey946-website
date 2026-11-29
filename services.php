@@ -1,0 +1,35 @@
+<?php
+$pageTitle = "Services | GREY946 Digital Solutions";
+$pageDescription = "Web development, custom software, UI/UX design, hosting and digital consultancy services from GREY946 Digital Solutions.";
+require_once __DIR__ . "/includes/config.php";
+require_once __DIR__ . "/includes/header.php";
+?>
+<section class="page-hero"><div class="container"><span class="eyebrow">OUR SERVICES</span><h1>Everything you need to<br><span class="gradient-text">move forward digitally.</span></h1><p>Flexible services for businesses, organisations and entrepreneurs.</p></div></section>
+<section class="section-pad service-intro"><div class="container service-intro-grid"><div><span class="eyebrow">A PRACTICAL PARTNER</span><h2>Choose the support your project <span class="gradient-text">actually needs.</span></h2></div><div><p>Some projects need a polished website. Others need a system that connects people, data and everyday tasks. We help clarify the problem first, then recommend a scope that fits your goals and resources.</p><p>Services can be delivered as standalone projects or combined into a broader digital build. The final scope, handover and any ongoing support are agreed in writing.</p></div></div></section>
+<section class="section-pad"><div class="container service-detail-list">
+  <?php
+  $services = [
+    ['id'=>'web','icon'=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>','t'=>'Web Development','d'=>'Professional, mobile-friendly websites that communicate your value and help customers take action.','l'=>['Business and corporate websites','Landing pages and campaign websites','Dynamic websites and content management','Website redesign, performance and maintenance'],'tag'=>'HTML· CSS· JavaScript· PHP'],
+    ['id'=>'software','icon'=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>','t'=>'Software Development','d'=>'Custom browser-based systems designed around your organisation\'s processes.','l'=>['Management and reporting systems','Booking and reservation platforms','Inventory and customer management','Database-driven web applications'],'tag'=>'PHP· MySQL· PDO'],
+    ['id'=>'design','icon'=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C22 6.5 17.5 2 12 2z"/></svg>','t'=>'UI/UX & Graphic Design','d'=>'Consistent visual communication and intuitive interfaces for digital products and brands.','l'=>['Website interface design','Wireframes and user journeys','Brand and marketing graphics','Responsive design systems'],'tag'=>'Figma· UI/UX'],
+    ['id'=>'hosting','icon'=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>','t'=>'Hosting & Domain Services','d'=>'Support to get your website online and keep its essential services organised.','l'=>['Domain and hosting setup assistance','Business email configuration','Website migration and backups','Maintenance and technical support'],'tag'=>'cPanel· Deployment'],
+    ['id'=>'consultancy','icon'=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>','t'=>'Digital Consultancy','d'=>'Practical advice for choosing, planning and improving your digital tools.','l'=>['Technology and platform selection','Digital project planning','Website and workflow reviews','Technical guidance for growing teams'],'tag'=>'Strategy· Planning'],
+  ];
+  foreach ($services as $s): ?>
+  <article id="<?= $s['id'] ?>" class="service-detail reveal"><div class="detail-number"><?= $s['icon'] ?></div>
+    <div><h2><?= $s['t'] ?></h2><p><?= $s['d'] ?></p><ul><?php foreach ($s['l'] as $li) echo '<li>' . e($li) . '</li>'; ?></ul></div>
+    <div class="detail-tag"><?= $s['tag'] ?></div>
+  </article>
+  <?php endforeach; ?>
+</div></section>
+<section class="section-pad section-muted"><div class="container"><div class="section-heading"><div><span class="eyebrow">HOW A PROJECT RUNS</span><h2>Clear steps. Shared decisions.</h2></div><p>You stay informed as the work moves from an initial brief to a working solution.</p></div><div class="process-grid"><div class="process-step"><span>01</span><h3>Understand</h3><p>We discuss your audience, objectives, current tools and constraints.</p></div><div class="process-step"><span>02</span><h3>Define</h3><p>We document the proposed features, deliverables, cost and timing.</p></div><div class="process-step"><span>03</span><h3>Build &amp; review</h3><p>We develop in stages and use your feedback to refine the result.</p></div><div class="process-step"><span>04</span><h3>Launch &amp; hand over</h3><p>We prepare the release and explain the agreed support options.</p></div></div></div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Web Development","url":"<?= e(SITE_URL) ?>/services.php#web"},
+  {"@type":"ListItem","position":2,"name":"Software Development","url":"<?= e(SITE_URL) ?>/services.php#software"},
+  {"@type":"ListItem","position":3,"name":"UI/UX & Graphic Design","url":"<?= e(SITE_URL) ?>/services.php#design"},
+  {"@type":"ListItem","position":4,"name":"Hosting & Domain Services","url":"<?= e(SITE_URL) ?>/services.php#hosting"},
+  {"@type":"ListItem","position":5,"name":"Digital Consultancy","url":"<?= e(SITE_URL) ?>/services.php#consultancy"}]}
+</script>
+<section class="cta-band"><div class="container cta-inner"><div><span class="eyebrow">LET'S DISCUSS YOUR NEEDS</span><h2>Not sure what you need?</h2><p>Share your goal and we can help define a suitable scope.</p></div><a class="btn btn-light-custom" href="contact.php">Talk to us <span aria-hidden="true"></span></a></div></section>
+<?php require_once __DIR__ . "/includes/footer.php"; ?>

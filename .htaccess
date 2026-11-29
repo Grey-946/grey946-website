@@ -1,0 +1,17 @@
+# GREY946 Digital Solutions
+Options -Indexes
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Protect config and database files from direct access
+<FilesMatch "\.(sql|md)$">
+  Require all denied
+</FilesMatch>
+
+ErrorDocument 404 /Grey%20946/404.php

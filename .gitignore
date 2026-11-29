@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# User uploads (keep the directory, ignore contents)
+includes/assets/img/portfolio/*
+!includes/assets/img/portfolio/.gitkeep
