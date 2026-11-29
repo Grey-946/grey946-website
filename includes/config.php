@@ -35,7 +35,7 @@ define('DB_PASS', '');
  | To regenerate: php -r "echo password_hash('YOUR_PASSWORD', PASSWORD_DEFAULT);"
  | ------------------------------------------------------------------------- */
 define('ADMIN_USER', 'admin');
-define('ADMIN_PASS_HASH', '$2y$12$bxVQZO9HvHAbw44R6vyRvOvmV6aN.9CsxR7u33TMK2UyU83FpdWfK');
+define('ADMIN_PASS_HASH', '$2y$12$nXq7W3O4c9Sjzqk/lnJZW.A4CSbjBGNYMTvcrKBvSKOGO0sPtMWfy');
 
 /* ----------------------------------------------------------------------------
  | Runtime
