@@ -16,7 +16,7 @@ define('SITE_EMAIL', 'info@grey946.co.tz');
 define('SITE_PHONE', '0747209476');            // display format
 define('SITE_WHATSAPP', '0747209476');         // display format
 define('SITE_WHATSAPP_INTL', '255747209476');  // wa.me format (country code, no +/leading 0)
-define('SITE_LOCATION', 'Tanzania');
+define('SITE_LOCATION', 'Dar es Salaam, Tanzania');
 define('SITE_MAP_URL', 'https://maps.app.goo.gl/QT3mUfgEiGd6rpYa6?g_st=ac');
 define('SITE_TAGLINE', 'Transforming Ideas Into Digital Reality');
 
