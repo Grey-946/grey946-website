@@ -71,7 +71,7 @@ require_once __DIR__ . "/includes/header.php";
 <div class="contact-aside"><span class="eyebrow">START A CONVERSATION</span><h2>Good projects begin with a <span class="gradient-text">clear conversation.</span></h2><p>Whether you need a website, a custom system or advice on your digital direction, send us a message.</p>
 <div class="contact-detail"><span>EMAIL</span><a href="mailto:<?= e(SITE_EMAIL) ?>"><?= e(SITE_EMAIL) ?></a></div>
 <div class="contact-detail"><span>WHATSAPP</span><a href="https://wa.me/<?= e(SITE_WHATSAPP_INTL) ?>" target="_blank" rel="noopener"><?= e(SITE_WHATSAPP) ?></a></div>
-<div class="contact-detail"><span>LOCATION</span><strong>Tanzania · Working worldwide</strong></div>
+<div class="contact-detail"><span>LOCATION</span><a href="<?= e(SITE_MAP_URL) ?>" target="_blank" rel="noopener">Tanzania · Working worldwide</a></div>
 <div class="contact-detail"><span>NEXT STEP</span><strong>We’ll review your enquiry and get in touch to discuss your goals.</strong></div></div>
 <div class="contact-form-wrap">
 <?php if ($success): ?>

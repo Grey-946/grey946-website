@@ -29,7 +29,7 @@
       <ul>
         <li><a href="mailto:<?= e(SITE_EMAIL) ?>"><?= e(SITE_EMAIL) ?></a></li>
         <li><a href="https://wa.me/<?= e(SITE_WHATSAPP_INTL) ?>" target="_blank" rel="noopener">WhatsApp: <?= e(SITE_WHATSAPP) ?></a></li>
-        <li><span><?= e(SITE_LOCATION) ?></span></li>
+        <li><a href="<?= e(SITE_MAP_URL) ?>" target="_blank" rel="noopener"><?= e(SITE_LOCATION) ?></a></li>
         <li><span>Working worldwide</span></li>
       </ul>
     </div>
