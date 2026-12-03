@@ -71,7 +71,7 @@ require_once __DIR__ . "/includes/header.php";
 <div class="contact-aside"><span class="eyebrow">START A CONVERSATION</span><h2>Good projects begin with a <span class="gradient-text">clear conversation.</span></h2><p>Whether you need a website, a custom system or advice on your digital direction, send us a message.</p>
 <div class="contact-detail"><span>EMAIL</span><a href="mailto:<?= e(SITE_EMAIL) ?>"><?= e(SITE_EMAIL) ?></a></div>
 <div class="contact-detail"><span>WHATSAPP</span><a href="https://wa.me/<?= e(SITE_WHATSAPP_INTL) ?>" target="_blank" rel="noopener"><?= e(SITE_WHATSAPP) ?></a></div>
-<div class="contact-detail"><span>LOCATION</span><a href="<?= e(SITE_MAP_URL) ?>" target="_blank" rel="noopener">Dar es Salaam, Tanzania · Working worldwide</a></div>
+<div class="contact-detail"><span>LOCATION</span><a href="<?= e(SITE_MAP_URL) ?>" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Dar es Salaam, Tanzania · Working worldwide</a></div>
 <div class="contact-detail"><span>NEXT STEP</span><strong>We’ll review your enquiry and get in touch to discuss your goals.</strong></div></div>
 <div class="contact-form-wrap">
 <?php if ($success): ?>
